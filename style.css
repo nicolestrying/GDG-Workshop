@@ -1,0 +1,11 @@
+#about {
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 2em;
+    justify-content: space-around;
+}
